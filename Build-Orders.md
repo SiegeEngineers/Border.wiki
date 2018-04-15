@@ -3,7 +3,7 @@ Build Orders are the initial sequence of steps you take during RTS games. They a
 ## How do I read the Build Orders?
 I guess it's straightforwards, but see below for some pointers. In compact mode there are no descriptions, in normal mode there is some additional info written there.
 ### Age of Empires 2
-`1->Wood` means send one Vil to chop Wood.   
+`1->Wood` means Build one Vil and send it to chop Wood.   
 `(17/21)` means after this step you have 17 villagers and 21 total population.  
 `Vil` means Villager  
 
