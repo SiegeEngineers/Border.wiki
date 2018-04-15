@@ -9,4 +9,6 @@ I guess it's straightforwards, but see below for some pointers. In compact mode 
 `(17/21)` means after this step you should have 17 villagers and 21 total population.  
 `Vil` means Villager  
 
+___The time shown is the optimal time if everything is done instantly. This is impossibly hard to get, even for pro players. Your goal is to get as close to this time as possible.___
+
 
